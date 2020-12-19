@@ -1,3 +1,3 @@
 Welcome to the Xenon Reader wiki!
 
-- [Planned Features](../Planned-Features)
+- [Planned Features](https://github.com/hkamran80/xenon-reader/wiki/Planned-Features)
