@@ -1,0 +1,10 @@
+- Library View
+    - Automatic scanning (should be able to restrict to a certain set of folders)
+    - Favorite reads
+    - Collections
+- Reading
+    - Bookmarks
+    - Multi-color highlights
+    - Notes
+- Native, modern interface
+    - Dark mode
